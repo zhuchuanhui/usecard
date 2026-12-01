@@ -1,9 +1,9 @@
 {
-  "candidateCount": 1383,
-  "fetchedCount": 1241,
-  "promotedCount": 26,
-  "skippedCount": 1357,
+  "candidateCount": 1398,
+  "fetchedCount": 1256,
+  "promotedCount": 30,
+  "skippedCount": 1368,
   "failedDomainCount": 1,
-  "retainedCount": 2,
-  "publishedProductCount": 28
+  "retainedCount": 3,
+  "publishedProductCount": 33
 }
