@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "20261205T075701Z",
-  "generatedAt": "2026-12-05T07:57:01.838Z",
-  "path": "catalog-20261205T075701Z.json",
-  "sha256": "35227da3ffbfa716f72e9ae026b337b94699e7fafd12ca34bb14a4817c673360",
+  "catalogVersion": "20261205T203657Z",
+  "generatedAt": "2026-12-05T20:36:57.107Z",
+  "path": "catalog-20261205T203657Z.json",
+  "sha256": "a1b937d59a886411fc4dab2f92be84721cda36f533b1e991ae659ce80aafa425",
   "productCount": 45,
   "issuerCoverage": {
     "registryCount": 114,
