@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "20261225T140025Z",
-  "generatedAt": "2026-12-25T14:00:25.890Z",
+  "version": "20261225T230051Z",
+  "generatedAt": "2026-12-25T23:00:51.774Z",
   "products": [
     {
       "id": "jcca-八十二-40代の最強の2枚",
@@ -35,7 +35,7 @@
           },
           "source": {
             "url": "https://www.82card.co.jp/blog/blog_202611-1/best-two-credit-cards-40s.html",
-            "observedAt": "2026-12-25T14:00:20.292Z",
+            "observedAt": "2026-12-25T23:00:47.095Z",
             "contentHash": "aa38ba7ab7cc142bfc3cc71aa097d571609a696963f2fa67144cb411a0b17e13",
             "freshness": "fresh"
           }
@@ -44,7 +44,7 @@
       "sources": [
         {
           "url": "https://www.82card.co.jp/blog/blog_202611-1/best-two-credit-cards-40s.html",
-          "observedAt": "2026-12-25T14:00:20.292Z",
+          "observedAt": "2026-12-25T23:00:47.095Z",
           "contentHash": "aa38ba7ab7cc142bfc3cc71aa097d571609a696963f2fa67144cb411a0b17e13",
           "freshness": "fresh"
         }
@@ -81,7 +81,7 @@
           },
           "source": {
             "url": "https://www.smbc-card.com/nyukai/affiliate/amazon/index.jsp",
-            "observedAt": "2026-12-25T13:59:32.389Z",
+            "observedAt": "2026-12-25T22:59:59.296Z",
             "contentHash": "4a1c378599fc15540bfc5e239a9b3d5ea9b30dcdd5a0db85388d08d01bdba83f",
             "freshness": "unavailable"
           }
@@ -107,7 +107,7 @@
           },
           "source": {
             "url": "https://www.smbc-card.com/nyukai/affiliate/amazon/index.jsp",
-            "observedAt": "2026-12-25T13:59:32.389Z",
+            "observedAt": "2026-12-25T22:59:59.296Z",
             "contentHash": "4a1c378599fc15540bfc5e239a9b3d5ea9b30dcdd5a0db85388d08d01bdba83f",
             "freshness": "unavailable"
           }
@@ -134,7 +134,7 @@
           },
           "source": {
             "url": "https://www.smbc-card.com/nyukai/affiliate/amazon/index.jsp",
-            "observedAt": "2026-12-25T13:59:32.389Z",
+            "observedAt": "2026-12-25T22:59:59.296Z",
             "contentHash": "4a1c378599fc15540bfc5e239a9b3d5ea9b30dcdd5a0db85388d08d01bdba83f",
             "freshness": "unavailable"
           }
@@ -143,7 +143,7 @@
       "sources": [
         {
           "url": "https://www.smbc-card.com/nyukai/affiliate/amazon/index.jsp",
-          "observedAt": "2026-12-25T13:59:32.389Z",
+          "observedAt": "2026-12-25T22:59:59.296Z",
           "contentHash": "4a1c378599fc15540bfc5e239a9b3d5ea9b30dcdd5a0db85388d08d01bdba83f",
           "freshness": "unavailable"
         }
@@ -185,7 +185,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/apollostation_ponta/index.html",
-            "observedAt": "2026-12-25T14:00:19.401Z",
+            "observedAt": "2026-12-25T23:00:45.057Z",
             "contentHash": "554af06250f1c179c7b7466629a6926228cf4a114afc28f2a84517f3759b9fc7",
             "freshness": "fresh"
           }
@@ -194,7 +194,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/apollostation_ponta/index.html",
-          "observedAt": "2026-12-25T14:00:19.401Z",
+          "observedAt": "2026-12-25T23:00:45.057Z",
           "contentHash": "554af06250f1c179c7b7466629a6926228cf4a114afc28f2a84517f3759b9fc7",
           "freshness": "fresh"
         }
@@ -235,7 +235,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/bmw/index.html",
-            "observedAt": "2026-12-25T14:00:19.497Z",
+            "observedAt": "2026-12-25T23:00:45.324Z",
             "contentHash": "822773d7a063e9e4000ef52017873b585490d8a820c64783851a750a5e9c51d3",
             "freshness": "fresh"
           }
@@ -244,7 +244,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/bmw/index.html",
-          "observedAt": "2026-12-25T14:00:19.497Z",
+          "observedAt": "2026-12-25T23:00:45.324Z",
           "contentHash": "822773d7a063e9e4000ef52017873b585490d8a820c64783851a750a5e9c51d3",
           "freshness": "fresh"
         }
@@ -286,7 +286,7 @@
           },
           "source": {
             "url": "https://www.82card.co.jp/blog/blog_202611-5/jcb-card-s-apple-pay.html",
-            "observedAt": "2026-12-25T14:00:20.169Z",
+            "observedAt": "2026-12-25T23:00:46.428Z",
             "contentHash": "ed4d3e0b0ddeeb9f12d167f42998b24fb876025f7fc2e8f932374b9c86661bce",
             "freshness": "fresh"
           }
@@ -295,7 +295,7 @@
       "sources": [
         {
           "url": "https://www.82card.co.jp/blog/blog_202611-5/jcb-card-s-apple-pay.html",
-          "observedAt": "2026-12-25T14:00:20.169Z",
+          "observedAt": "2026-12-25T23:00:46.428Z",
           "contentHash": "ed4d3e0b0ddeeb9f12d167f42998b24fb876025f7fc2e8f932374b9c86661bce",
           "freshness": "fresh"
         }
@@ -335,7 +335,7 @@
           },
           "source": {
             "url": "https://www.jcb.co.jp/ordercard/kojin_card/os_card_s.html",
-            "observedAt": "2026-12-25T13:59:29.502Z",
+            "observedAt": "2026-12-25T22:59:57.058Z",
             "contentHash": "b73432b160d4f551783729418d43a890f8a2e9bed7f24566ed9f52e461cc01cf",
             "freshness": "fresh"
           }
@@ -344,7 +344,7 @@
       "sources": [
         {
           "url": "https://www.jcb.co.jp/ordercard/kojin_card/os_card_s.html",
-          "observedAt": "2026-12-25T13:59:29.502Z",
+          "observedAt": "2026-12-25T22:59:57.058Z",
           "contentHash": "b73432b160d4f551783729418d43a890f8a2e9bed7f24566ed9f52e461cc01cf",
           "freshness": "fresh"
         }
@@ -385,7 +385,7 @@
           },
           "source": {
             "url": "https://www.shinkincard.co.jp/application/card/jcb/jcb_s.html",
-            "observedAt": "2026-12-25T14:00:19.459Z",
+            "observedAt": "2026-12-25T23:00:44.995Z",
             "contentHash": "a4fdb15b36db7f22c87660ec5fad18063e8637b77ae33b8de096f32b02f0f4e2",
             "freshness": "fresh"
           }
@@ -394,7 +394,7 @@
       "sources": [
         {
           "url": "https://www.shinkincard.co.jp/application/card/jcb/jcb_s.html",
-          "observedAt": "2026-12-25T14:00:19.459Z",
+          "observedAt": "2026-12-25T23:00:44.995Z",
           "contentHash": "a4fdb15b36db7f22c87660ec5fad18063e8637b77ae33b8de096f32b02f0f4e2",
           "freshness": "fresh"
         }
@@ -436,7 +436,7 @@
           },
           "source": {
             "url": "https://www.82card.co.jp/blog/blog_202608-5/jcb-card-s-vs-w.html",
-            "observedAt": "2026-12-25T14:00:21.021Z",
+            "observedAt": "2026-12-25T23:00:47.131Z",
             "contentHash": "01de96f51c3acf0c988b8af5bdb536bbfeb82e9423769b4d3481ee26b48a64a9",
             "freshness": "fresh"
           }
@@ -445,7 +445,7 @@
       "sources": [
         {
           "url": "https://www.82card.co.jp/blog/blog_202608-5/jcb-card-s-vs-w.html",
-          "observedAt": "2026-12-25T14:00:21.021Z",
+          "observedAt": "2026-12-25T23:00:47.131Z",
           "contentHash": "01de96f51c3acf0c988b8af5bdb536bbfeb82e9423769b4d3481ee26b48a64a9",
           "freshness": "fresh"
         }
@@ -487,7 +487,7 @@
           },
           "source": {
             "url": "https://www.82card.co.jp/blog/blog_202610-2/jcb-card-s-demerits.html",
-            "observedAt": "2026-12-25T14:00:20.576Z",
+            "observedAt": "2026-12-25T23:00:47.076Z",
             "contentHash": "19f0e6bdc93492f46ab677bd7d8bb23a0cc4fa630996b2c8653e62011979c10c",
             "freshness": "fresh"
           }
@@ -496,7 +496,7 @@
       "sources": [
         {
           "url": "https://www.82card.co.jp/blog/blog_202610-2/jcb-card-s-demerits.html",
-          "observedAt": "2026-12-25T14:00:20.576Z",
+          "observedAt": "2026-12-25T23:00:47.076Z",
           "contentHash": "19f0e6bdc93492f46ab677bd7d8bb23a0cc4fa630996b2c8653e62011979c10c",
           "freshness": "fresh"
         }
@@ -538,7 +538,7 @@
           },
           "source": {
             "url": "https://www.resonacard.co.jp/cards/jcb_365/",
-            "observedAt": "2026-12-25T14:00:18.986Z",
+            "observedAt": "2026-12-25T23:00:45.360Z",
             "contentHash": "02f07975bc9bd7f5a6c7c0287f1b72c194b987988ad2e312c817e2826b18c5e2",
             "freshness": "unavailable"
           }
@@ -547,7 +547,7 @@
       "sources": [
         {
           "url": "https://www.resonacard.co.jp/cards/jcb_365/",
-          "observedAt": "2026-12-25T14:00:18.986Z",
+          "observedAt": "2026-12-25T23:00:45.360Z",
           "contentHash": "02f07975bc9bd7f5a6c7c0287f1b72c194b987988ad2e312c817e2826b18c5e2",
           "freshness": "unavailable"
         }
@@ -588,7 +588,7 @@
           },
           "source": {
             "url": "https://www.shinkincard.co.jp/application/card/jcb/jcb_gold.html",
-            "observedAt": "2026-12-25T14:00:19.801Z",
+            "observedAt": "2026-12-25T23:00:45.372Z",
             "contentHash": "0287c340ad52d01f439f469a6f48125cc600442384aad39a5278b4ef6f331c4f",
             "freshness": "fresh"
           }
@@ -597,7 +597,7 @@
       "sources": [
         {
           "url": "https://www.shinkincard.co.jp/application/card/jcb/jcb_gold.html",
-          "observedAt": "2026-12-25T14:00:19.801Z",
+          "observedAt": "2026-12-25T23:00:45.372Z",
           "contentHash": "0287c340ad52d01f439f469a6f48125cc600442384aad39a5278b4ef6f331c4f",
           "freshness": "fresh"
         }
@@ -638,7 +638,7 @@
           },
           "source": {
             "url": "https://www.shinkincard.co.jp/application/card/jcb/jcb_general.html",
-            "observedAt": "2026-12-25T14:00:20.156Z",
+            "observedAt": "2026-12-25T23:00:45.770Z",
             "contentHash": "bcc70b2f7d7d8bd567270f11d5084b4856649e418d392678464d94126f8e25c9",
             "freshness": "fresh"
           }
@@ -647,7 +647,7 @@
       "sources": [
         {
           "url": "https://www.shinkincard.co.jp/application/card/jcb/jcb_general.html",
-          "observedAt": "2026-12-25T14:00:20.156Z",
+          "observedAt": "2026-12-25T23:00:45.770Z",
           "contentHash": "bcc70b2f7d7d8bd567270f11d5084b4856649e418d392678464d94126f8e25c9",
           "freshness": "fresh"
         }
@@ -689,7 +689,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/kips/index.html",
-            "observedAt": "2026-12-25T14:00:19.999Z",
+            "observedAt": "2026-12-25T23:00:45.718Z",
             "contentHash": "325bf7294e0a96258a28196096b421d104d1d308b9b38424e772588dbb41ce2e",
             "freshness": "fresh"
           }
@@ -698,7 +698,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/kips/index.html",
-          "observedAt": "2026-12-25T14:00:19.999Z",
+          "observedAt": "2026-12-25T23:00:45.718Z",
           "contentHash": "325bf7294e0a96258a28196096b421d104d1d308b9b38424e772588dbb41ce2e",
           "freshness": "fresh"
         }
@@ -739,7 +739,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/mini/index.html",
-            "observedAt": "2026-12-25T14:00:20.400Z",
+            "observedAt": "2026-12-25T23:00:46.130Z",
             "contentHash": "fad7b606d298457a461dacd1c26590921f12652c3fc288c86e17aec35a0d8ef8",
             "freshness": "fresh"
           }
@@ -748,7 +748,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/mini/index.html",
-          "observedAt": "2026-12-25T14:00:20.400Z",
+          "observedAt": "2026-12-25T23:00:46.130Z",
           "contentHash": "fad7b606d298457a461dacd1c26590921f12652c3fc288c86e17aec35a0d8ef8",
           "freshness": "fresh"
         }
@@ -788,7 +788,7 @@
           },
           "source": {
             "url": "https://www.smbc-card.com/olive_flexible_pay/card/index.jsp",
-            "observedAt": "2026-12-25T13:59:31.444Z",
+            "observedAt": "2026-12-25T22:59:58.786Z",
             "contentHash": "4d234ddc5893ed2096ba67fd52f982622866ce966e96da02bb2d5d7ed4a1e16a",
             "freshness": "unavailable"
           }
@@ -840,8 +840,8 @@
           },
           "source": {
             "url": "https://faq-nyukai.smbc-card.com/--69969b97f2e8a6717b2ae9d4",
-            "observedAt": "2026-12-25T13:59:32.267Z",
-            "contentHash": "a293a82f09d03d20fb3ce966bd1f9adc9f3fdfb77651450fa01e4ee2f9032d45",
+            "observedAt": "2026-12-25T22:59:59.264Z",
+            "contentHash": "0407a8651a94c13e917ebce44d9426cae891860ed671ef65f78c5b24e829d693",
             "freshness": "fresh"
           }
         }
@@ -849,14 +849,14 @@
       "sources": [
         {
           "url": "https://www.smbc-card.com/olive_flexible_pay/card/index.jsp",
-          "observedAt": "2026-12-25T13:59:31.444Z",
+          "observedAt": "2026-12-25T22:59:58.786Z",
           "contentHash": "4d234ddc5893ed2096ba67fd52f982622866ce966e96da02bb2d5d7ed4a1e16a",
           "freshness": "unavailable"
         },
         {
           "url": "https://faq-nyukai.smbc-card.com/--69969b97f2e8a6717b2ae9d4",
-          "observedAt": "2026-12-25T13:59:32.267Z",
-          "contentHash": "a293a82f09d03d20fb3ce966bd1f9adc9f3fdfb77651450fa01e4ee2f9032d45",
+          "observedAt": "2026-12-25T22:59:59.264Z",
+          "contentHash": "0407a8651a94c13e917ebce44d9426cae891860ed671ef65f78c5b24e829d693",
           "freshness": "fresh"
         }
       ]
@@ -896,7 +896,7 @@
           },
           "source": {
             "url": "https://www.orico.co.jp/creditcard/list/thepoint/",
-            "observedAt": "2026-12-25T13:59:36.369Z",
+            "observedAt": "2026-12-25T23:00:02.928Z",
             "contentHash": "0d6034866d058f47c555d208b91946f6d445ef4a9e72e87248456bf04bd7668a",
             "freshness": "fresh"
           }
@@ -905,7 +905,7 @@
       "sources": [
         {
           "url": "https://www.orico.co.jp/creditcard/list/thepoint/",
-          "observedAt": "2026-12-25T13:59:36.369Z",
+          "observedAt": "2026-12-25T23:00:02.928Z",
           "contentHash": "0d6034866d058f47c555d208b91946f6d445ef4a9e72e87248456bf04bd7668a",
           "freshness": "fresh"
         }
@@ -949,7 +949,7 @@
           },
           "source": {
             "url": "https://www.paypay-card.co.jp/service/benefit/point/",
-            "observedAt": "2026-12-25T13:59:37.816Z",
+            "observedAt": "2026-12-25T23:00:03.891Z",
             "contentHash": "d60b6d62685557f5f2a0bf46bbbbb5713b276ed17d30584339f86a74b9a36a68",
             "freshness": "fresh"
           }
@@ -958,13 +958,13 @@
       "sources": [
         {
           "url": "https://www.paypay-card.co.jp/service/benefit/point/",
-          "observedAt": "2026-12-25T13:59:37.816Z",
+          "observedAt": "2026-12-25T23:00:03.891Z",
           "contentHash": "d60b6d62685557f5f2a0bf46bbbbb5713b276ed17d30584339f86a74b9a36a68",
           "freshness": "fresh"
         },
         {
           "url": "https://www.paypay-card.co.jp/service/card/fee/",
-          "observedAt": "2026-12-25T13:59:38.122Z",
+          "observedAt": "2026-12-25T23:00:04.293Z",
           "contentHash": "430da4f122a8b88526dd9ac1b3eafc47c855f398f2c371d57e482c41a6433e9b",
           "freshness": "fresh"
         }
@@ -1003,7 +1003,7 @@
           },
           "source": {
             "url": "https://www.saisoncard.co.jp/creditcard/lineup/102/",
-            "observedAt": "2026-12-25T13:59:33.505Z",
+            "observedAt": "2026-12-25T23:00:00.369Z",
             "contentHash": "bed0e16990ee402a0bac37b6a538842ace6edd052466d566aa398c6c72457664",
             "freshness": "fresh"
           }
@@ -1029,7 +1029,7 @@
           },
           "source": {
             "url": "https://www.saisoncard.co.jp/creditcard/lineup/102/",
-            "observedAt": "2026-12-25T13:59:33.505Z",
+            "observedAt": "2026-12-25T23:00:00.369Z",
             "contentHash": "bed0e16990ee402a0bac37b6a538842ace6edd052466d566aa398c6c72457664",
             "freshness": "fresh"
           }
@@ -1038,7 +1038,7 @@
       "sources": [
         {
           "url": "https://www.saisoncard.co.jp/creditcard/lineup/102/",
-          "observedAt": "2026-12-25T13:59:33.505Z",
+          "observedAt": "2026-12-25T23:00:00.369Z",
           "contentHash": "bed0e16990ee402a0bac37b6a538842ace6edd052466d566aa398c6c72457664",
           "freshness": "fresh"
         }
@@ -1080,7 +1080,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/tepco_gold/index.html",
-            "observedAt": "2026-12-25T14:00:21.242Z",
+            "observedAt": "2026-12-25T23:00:46.525Z",
             "contentHash": "95b78e13b3e360fb36e7901f3da099776cdd3c269bc1c060641adb91d3334a8f",
             "freshness": "fresh"
           }
@@ -1089,7 +1089,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/tepco_gold/index.html",
-          "observedAt": "2026-12-25T14:00:21.242Z",
+          "observedAt": "2026-12-25T23:00:46.525Z",
           "contentHash": "95b78e13b3e360fb36e7901f3da099776cdd3c269bc1c060641adb91d3334a8f",
           "freshness": "fresh"
         }
@@ -1131,7 +1131,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/tepco/index.html",
-            "observedAt": "2026-12-25T14:00:21.332Z",
+            "observedAt": "2026-12-25T23:00:46.917Z",
             "contentHash": "88cfd68b8317fc85e33a5b105054390652a553d193d615f43ed46b04be273ac0",
             "freshness": "fresh"
           }
@@ -1140,7 +1140,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/tepco/index.html",
-          "observedAt": "2026-12-25T14:00:21.332Z",
+          "observedAt": "2026-12-25T23:00:46.917Z",
           "contentHash": "88cfd68b8317fc85e33a5b105054390652a553d193d615f43ed46b04be273ac0",
           "freshness": "fresh"
         }
@@ -1182,7 +1182,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/tokyometro_gold_pasmo/index.html",
-            "observedAt": "2026-12-25T14:00:21.469Z",
+            "observedAt": "2026-12-25T23:00:47.333Z",
             "contentHash": "f039ae4aa33c7ee980009430803e5fb33836dbe62c8f4e9881b754adb3611cbc",
             "freshness": "fresh"
           }
@@ -1191,7 +1191,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/tokyometro_gold_pasmo/index.html",
-          "observedAt": "2026-12-25T14:00:21.469Z",
+          "observedAt": "2026-12-25T23:00:47.333Z",
           "contentHash": "f039ae4aa33c7ee980009430803e5fb33836dbe62c8f4e9881b754adb3611cbc",
           "freshness": "fresh"
         }
@@ -1233,7 +1233,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/tokyometro_prime/index.html",
-            "observedAt": "2026-12-25T14:00:21.942Z",
+            "observedAt": "2026-12-25T23:00:47.728Z",
             "contentHash": "3e8d1061587c7de3daaccc5d607e87cfb09fcf56aeb8e3a83fc23f5c7863e461",
             "freshness": "fresh"
           }
@@ -1242,7 +1242,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/tokyometro_prime/index.html",
-          "observedAt": "2026-12-25T14:00:21.942Z",
+          "observedAt": "2026-12-25T23:00:47.728Z",
           "contentHash": "3e8d1061587c7de3daaccc5d607e87cfb09fcf56aeb8e3a83fc23f5c7863e461",
           "freshness": "fresh"
         }
@@ -1284,7 +1284,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/tokyometro_prime_pasmo/index.html",
-            "observedAt": "2026-12-25T14:00:22.529Z",
+            "observedAt": "2026-12-25T23:00:48.116Z",
             "contentHash": "162decbe0ed093e0398a2b04117ea0aa8ef69fdb67751c68effdebdde5869c62",
             "freshness": "fresh"
           }
@@ -1293,7 +1293,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/tokyometro_prime_pasmo/index.html",
-          "observedAt": "2026-12-25T14:00:22.529Z",
+          "observedAt": "2026-12-25T23:00:48.116Z",
           "contentHash": "162decbe0ed093e0398a2b04117ea0aa8ef69fdb67751c68effdebdde5869c62",
           "freshness": "fresh"
         }
@@ -1335,7 +1335,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/tokyometro_gold/index.html",
-            "observedAt": "2026-12-25T14:00:22.675Z",
+            "observedAt": "2026-12-25T23:00:48.521Z",
             "contentHash": "2138d1e9b3d925e6c17a4f2af4ded10dea4c9db337265074e6cb411748e75d6d",
             "freshness": "fresh"
           }
@@ -1344,7 +1344,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/tokyometro_gold/index.html",
-          "observedAt": "2026-12-25T14:00:22.675Z",
+          "observedAt": "2026-12-25T23:00:48.521Z",
           "contentHash": "2138d1e9b3d925e6c17a4f2af4ded10dea4c9db337265074e6cb411748e75d6d",
           "freshness": "fresh"
         }
@@ -1385,7 +1385,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/m_viaso/index.html",
-            "observedAt": "2026-12-25T14:00:23.212Z",
+            "observedAt": "2026-12-25T23:00:48.924Z",
             "contentHash": "f538fd36925a8d7cbb08f92f87057588a8503e60fc38029d3bd1fa4819180848",
             "freshness": "fresh"
           }
@@ -1394,7 +1394,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/m_viaso/index.html",
-          "observedAt": "2026-12-25T14:00:23.212Z",
+          "observedAt": "2026-12-25T23:00:48.924Z",
           "contentHash": "f538fd36925a8d7cbb08f92f87057588a8503e60fc38029d3bd1fa4819180848",
           "freshness": "fresh"
         }
@@ -1437,7 +1437,7 @@
           },
           "source": {
             "url": "https://www.kyushu-card.co.jp/get_card_personal/card_list/visa/platinum_card/",
-            "observedAt": "2026-12-25T14:00:23.564Z",
+            "observedAt": "2026-12-25T23:00:48.698Z",
             "contentHash": "9ad5fd2f1c6d24c0a30f588aab310dde022d68e4e0b050b4fb8636f578965c9d",
             "freshness": "fresh"
           }
@@ -1446,7 +1446,7 @@
       "sources": [
         {
           "url": "https://www.kyushu-card.co.jp/get_card_personal/card_list/visa/platinum_card/",
-          "observedAt": "2026-12-25T14:00:23.564Z",
+          "observedAt": "2026-12-25T23:00:48.698Z",
           "contentHash": "9ad5fd2f1c6d24c0a30f588aab310dde022d68e4e0b050b4fb8636f578965c9d",
           "freshness": "fresh"
         }
@@ -1488,7 +1488,7 @@
           },
           "source": {
             "url": "https://www.aeon.co.jp/card/lineup/aeoncardwaon/",
-            "observedAt": "2026-12-25T14:00:18.125Z",
+            "observedAt": "2026-12-25T23:00:44.297Z",
             "contentHash": "a34822d655d793a571004c82bda8e8575b000a78b2604c2a69d32782f9193e88",
             "freshness": "unavailable"
           }
@@ -1515,7 +1515,7 @@
           },
           "source": {
             "url": "https://www.aeon.co.jp/card/lineup/aeoncardwaon/",
-            "observedAt": "2026-12-25T14:00:18.125Z",
+            "observedAt": "2026-12-25T23:00:44.297Z",
             "contentHash": "a34822d655d793a571004c82bda8e8575b000a78b2604c2a69d32782f9193e88",
             "freshness": "unavailable"
           }
@@ -1545,7 +1545,7 @@
           },
           "source": {
             "url": "https://www.aeon.co.jp/merit/thanks_day/",
-            "observedAt": "2026-12-25T14:00:18.125Z",
+            "observedAt": "2026-12-25T23:00:44.297Z",
             "contentHash": "e3eba90cd0044e34364a0b13e943fef10fc3721bd49b8b0ad63c0aa2204fbd9e",
             "freshness": "unavailable"
           }
@@ -1554,13 +1554,13 @@
       "sources": [
         {
           "url": "https://www.aeon.co.jp/card/lineup/aeoncardwaon/",
-          "observedAt": "2026-12-25T14:00:18.125Z",
+          "observedAt": "2026-12-25T23:00:44.297Z",
           "contentHash": "a34822d655d793a571004c82bda8e8575b000a78b2604c2a69d32782f9193e88",
           "freshness": "unavailable"
         },
         {
           "url": "https://www.aeon.co.jp/merit/thanks_day/",
-          "observedAt": "2026-12-25T14:00:18.125Z",
+          "observedAt": "2026-12-25T23:00:44.297Z",
           "contentHash": "e3eba90cd0044e34364a0b13e943fef10fc3721bd49b8b0ad63c0aa2204fbd9e",
           "freshness": "unavailable"
         }
@@ -1600,8 +1600,8 @@
           },
           "source": {
             "url": "https://www.eposcard.co.jp/smp/aflt/index2.html",
-            "observedAt": "2026-12-25T13:59:35.177Z",
-            "contentHash": "b0b9bb113d123e2580e971c5ad615c44c5ec3b7a7b5ee3f8e713ddcf9deb463e",
+            "observedAt": "2026-12-25T23:00:01.973Z",
+            "contentHash": "c4823f1ca566e1f23f01e7f31c35b025c2de59c469baf4226d0c26affea72ccc",
             "freshness": "fresh"
           }
         }
@@ -1609,8 +1609,8 @@
       "sources": [
         {
           "url": "https://www.eposcard.co.jp/smp/aflt/index2.html",
-          "observedAt": "2026-12-25T13:59:35.177Z",
-          "contentHash": "b0b9bb113d123e2580e971c5ad615c44c5ec3b7a7b5ee3f8e713ddcf9deb463e",
+          "observedAt": "2026-12-25T23:00:01.973Z",
+          "contentHash": "c4823f1ca566e1f23f01e7f31c35b025c2de59c469baf4226d0c26affea72ccc",
           "freshness": "fresh"
         }
       ]
@@ -1649,8 +1649,8 @@
           },
           "source": {
             "url": "https://www.okigin-jcb.co.jp/personal/1591934260/card_s/",
-            "observedAt": "2026-12-25T14:00:22.617Z",
-            "contentHash": "9957b0040d635a83ebbd7ee6e981a5399184f790051f3ae4a546c00ac4f54b15",
+            "observedAt": "2026-12-25T23:00:48.672Z",
+            "contentHash": "047a8b0d8dc87ce8315762e3044ef9d8a9d66822a747da4b89dc6f4a47fa07f0",
             "freshness": "fresh"
           }
         }
@@ -1658,8 +1658,8 @@
       "sources": [
         {
           "url": "https://www.okigin-jcb.co.jp/personal/1591934260/card_s/",
-          "observedAt": "2026-12-25T14:00:22.617Z",
-          "contentHash": "9957b0040d635a83ebbd7ee6e981a5399184f790051f3ae4a546c00ac4f54b15",
+          "observedAt": "2026-12-25T23:00:48.672Z",
+          "contentHash": "047a8b0d8dc87ce8315762e3044ef9d8a9d66822a747da4b89dc6f4a47fa07f0",
           "freshness": "fresh"
         }
       ]
@@ -1697,7 +1697,7 @@
           },
           "source": {
             "url": "https://www.kyushu-card.co.jp/",
-            "observedAt": "2026-12-25T14:00:23.391Z",
+            "observedAt": "2026-12-25T23:00:48.746Z",
             "contentHash": "d405777b89232effb88e2a4e95ca54de721e7f2ab434a2ab0f903cf84625873c",
             "freshness": "fresh"
           }
@@ -1706,7 +1706,7 @@
       "sources": [
         {
           "url": "https://www.kyushu-card.co.jp/",
-          "observedAt": "2026-12-25T14:00:23.391Z",
+          "observedAt": "2026-12-25T23:00:48.746Z",
           "contentHash": "d405777b89232effb88e2a4e95ca54de721e7f2ab434a2ab0f903cf84625873c",
           "freshness": "fresh"
         }
@@ -1748,7 +1748,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/dinos/index.html",
-            "observedAt": "2026-12-25T14:00:23.475Z",
+            "observedAt": "2026-12-25T23:00:49.327Z",
             "contentHash": "595f854fd78e5f53a1907d0f074a1730df001d87f26f6489d76fdd7556ba4811",
             "freshness": "fresh"
           }
@@ -1757,7 +1757,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/dinos/index.html",
-          "observedAt": "2026-12-25T14:00:23.475Z",
+          "observedAt": "2026-12-25T23:00:49.327Z",
           "contentHash": "595f854fd78e5f53a1907d0f074a1730df001d87f26f6489d76fdd7556ba4811",
           "freshness": "fresh"
         }
@@ -1799,7 +1799,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/pia/index.html",
-            "observedAt": "2026-12-25T14:00:23.865Z",
+            "observedAt": "2026-12-25T23:00:49.728Z",
             "contentHash": "7d2c62ceb744732ae9d69e15b6ea7131f0dc4a2a259bd23b5af6608aff7c182a",
             "freshness": "fresh"
           }
@@ -1808,7 +1808,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/pia/index.html",
-          "observedAt": "2026-12-25T14:00:23.865Z",
+          "observedAt": "2026-12-25T23:00:49.728Z",
           "contentHash": "7d2c62ceb744732ae9d69e15b6ea7131f0dc4a2a259bd23b5af6608aff7c182a",
           "freshness": "fresh"
         }
@@ -1850,7 +1850,7 @@
           },
           "source": {
             "url": "https://www.saisoncard.co.jp/creditcard/lineup/064/",
-            "observedAt": "2026-12-25T13:59:33.828Z",
+            "observedAt": "2026-12-25T23:00:00.662Z",
             "contentHash": "357f48a721075f942e2f9556a4436883173c86713439b9fe76bc48908877f05d",
             "freshness": "fresh"
           }
@@ -1859,7 +1859,7 @@
       "sources": [
         {
           "url": "https://www.saisoncard.co.jp/creditcard/lineup/064/",
-          "observedAt": "2026-12-25T13:59:33.828Z",
+          "observedAt": "2026-12-25T23:00:00.662Z",
           "contentHash": "357f48a721075f942e2f9556a4436883173c86713439b9fe76bc48908877f05d",
           "freshness": "fresh"
         }
@@ -1902,7 +1902,7 @@
           },
           "source": {
             "url": "https://www.rakuten-card.co.jp/card/rakuten-card/",
-            "observedAt": "2026-12-25T13:59:30.227Z",
+            "observedAt": "2026-12-25T22:59:57.893Z",
             "contentHash": "98bba6c1db8562f5dfc496f751d232aa0dbb4d88e9118314383b3135fee5225e",
             "freshness": "unavailable"
           }
@@ -1931,7 +1931,7 @@
           },
           "source": {
             "url": "https://www.rakuten-card.co.jp/card/rakuten-card/",
-            "observedAt": "2026-12-25T13:59:30.227Z",
+            "observedAt": "2026-12-25T22:59:57.893Z",
             "contentHash": "98bba6c1db8562f5dfc496f751d232aa0dbb4d88e9118314383b3135fee5225e",
             "freshness": "unavailable"
           }
@@ -1940,7 +1940,7 @@
       "sources": [
         {
           "url": "https://www.rakuten-card.co.jp/card/rakuten-card/",
-          "observedAt": "2026-12-25T13:59:30.227Z",
+          "observedAt": "2026-12-25T22:59:57.893Z",
           "contentHash": "98bba6c1db8562f5dfc496f751d232aa0dbb4d88e9118314383b3135fee5225e",
           "freshness": "unavailable"
         }
@@ -1981,7 +1981,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/tamagawa_sc_supportdog/index.html",
-            "observedAt": "2026-12-25T14:00:24.280Z",
+            "observedAt": "2026-12-25T23:00:50.124Z",
             "contentHash": "0934087a648c7849aa63e149b639a960ccb24df59d9701cdc411795eeca102cd",
             "freshness": "fresh"
           }
@@ -1990,7 +1990,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/tamagawa_sc_supportdog/index.html",
-          "observedAt": "2026-12-25T14:00:24.280Z",
+          "observedAt": "2026-12-25T23:00:50.124Z",
           "contentHash": "0934087a648c7849aa63e149b639a960ccb24df59d9701cdc411795eeca102cd",
           "freshness": "fresh"
         }
@@ -2033,7 +2033,7 @@
           },
           "source": {
             "url": "https://www.kyushu-card.co.jp/get_card_personal/card_list/visa/classic_card_qr/",
-            "observedAt": "2026-12-25T14:00:23.800Z",
+            "observedAt": "2026-12-25T23:00:49.148Z",
             "contentHash": "6faa9ea226d6ebafc26bbae93c905556eaa7f36cc714f1c36cf5c4eea48ae3aa",
             "freshness": "fresh"
           }
@@ -2042,7 +2042,7 @@
       "sources": [
         {
           "url": "https://www.kyushu-card.co.jp/get_card_personal/card_list/visa/classic_card_qr/",
-          "observedAt": "2026-12-25T14:00:23.800Z",
+          "observedAt": "2026-12-25T23:00:49.148Z",
           "contentHash": "6faa9ea226d6ebafc26bbae93c905556eaa7f36cc714f1c36cf5c4eea48ae3aa",
           "freshness": "fresh"
         }
@@ -2085,7 +2085,7 @@
           },
           "source": {
             "url": "https://www.kyushu-card.co.jp/get_card_personal/card_list/visa/gold_card_qr/",
-            "observedAt": "2026-12-25T14:00:24.203Z",
+            "observedAt": "2026-12-25T23:00:49.557Z",
             "contentHash": "b83f5623b8aa49bae6c76359e40190f1fa660a854c2757709adc5111babc5267",
             "freshness": "fresh"
           }
@@ -2094,7 +2094,7 @@
       "sources": [
         {
           "url": "https://www.kyushu-card.co.jp/get_card_personal/card_list/visa/gold_card_qr/",
-          "observedAt": "2026-12-25T14:00:24.203Z",
+          "observedAt": "2026-12-25T23:00:49.557Z",
           "contentHash": "b83f5623b8aa49bae6c76359e40190f1fa660a854c2757709adc5111babc5267",
           "freshness": "fresh"
         }
@@ -2135,7 +2135,7 @@
           },
           "source": {
             "url": "https://www.smbc-card.com/nyukai/card/gold-numberless.jsp",
-            "observedAt": "2026-12-25T13:59:30.599Z",
+            "observedAt": "2026-12-25T22:59:57.978Z",
             "contentHash": "4535cd1e47c2db572c52842a1241d987a06d00e0d3bba7734f610892a711ccfa",
             "freshness": "unavailable"
           }
@@ -2186,7 +2186,7 @@
           },
           "source": {
             "url": "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
-            "observedAt": "2026-12-25T13:59:31.033Z",
+            "observedAt": "2026-12-25T22:59:58.391Z",
             "contentHash": "ec704ead15536b658da3f78d6eaecf3b0ed72986bd877255c5279772025fa3f4",
             "freshness": "unavailable"
           }
@@ -2195,13 +2195,13 @@
       "sources": [
         {
           "url": "https://www.smbc-card.com/nyukai/card/gold-numberless.jsp",
-          "observedAt": "2026-12-25T13:59:30.599Z",
+          "observedAt": "2026-12-25T22:59:57.978Z",
           "contentHash": "4535cd1e47c2db572c52842a1241d987a06d00e0d3bba7734f610892a711ccfa",
           "freshness": "unavailable"
         },
         {
           "url": "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
-          "observedAt": "2026-12-25T13:59:31.033Z",
+          "observedAt": "2026-12-25T22:59:58.391Z",
           "contentHash": "ec704ead15536b658da3f78d6eaecf3b0ed72986bd877255c5279772025fa3f4",
           "freshness": "unavailable"
         }
@@ -2242,7 +2242,7 @@
           },
           "source": {
             "url": "https://www.smbc-card.com/nyukai/card/numberless.jsp",
-            "observedAt": "2026-12-25T13:59:33.937Z",
+            "observedAt": "2026-12-25T23:00:00.739Z",
             "contentHash": "715bd6e29cde8664abd275e3948d082021862da48c9a589a4a60bd1ae7cad659",
             "freshness": "unavailable"
           }
@@ -2294,7 +2294,7 @@
           },
           "source": {
             "url": "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
-            "observedAt": "2026-12-25T13:59:34.333Z",
+            "observedAt": "2026-12-25T23:00:01.098Z",
             "contentHash": "ec704ead15536b658da3f78d6eaecf3b0ed72986bd877255c5279772025fa3f4",
             "freshness": "unavailable"
           }
@@ -2303,13 +2303,13 @@
       "sources": [
         {
           "url": "https://www.smbc-card.com/nyukai/card/numberless.jsp",
-          "observedAt": "2026-12-25T13:59:33.937Z",
+          "observedAt": "2026-12-25T23:00:00.739Z",
           "contentHash": "715bd6e29cde8664abd275e3948d082021862da48c9a589a4a60bd1ae7cad659",
           "freshness": "unavailable"
         },
         {
           "url": "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
-          "observedAt": "2026-12-25T13:59:34.333Z",
+          "observedAt": "2026-12-25T23:00:01.098Z",
           "contentHash": "ec704ead15536b658da3f78d6eaecf3b0ed72986bd877255c5279772025fa3f4",
           "freshness": "unavailable"
         }
@@ -2352,7 +2352,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/mucard/index06.html",
-            "observedAt": "2026-12-25T14:00:24.681Z",
+            "observedAt": "2026-12-25T23:00:50.527Z",
             "contentHash": "19caf84bba12a73b37f3381fd0f7381851eeb67d6c5451bdb791e229e2f87034",
             "freshness": "fresh"
           }
@@ -2361,7 +2361,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/mucard/index06.html",
-          "observedAt": "2026-12-25T14:00:24.681Z",
+          "observedAt": "2026-12-25T23:00:50.527Z",
           "contentHash": "19caf84bba12a73b37f3381fd0f7381851eeb67d6c5451bdb791e229e2f87034",
           "freshness": "fresh"
         }
@@ -2404,7 +2404,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/mucard_goldprestige/index.html",
-            "observedAt": "2026-12-25T14:00:25.084Z",
+            "observedAt": "2026-12-25T23:00:50.941Z",
             "contentHash": "dbdf3a7f5d33751bf4e551aa2bab76c323c49e4a9735194b90bb539712c08c20",
             "freshness": "fresh"
           }
@@ -2413,7 +2413,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/mucard_goldprestige/index.html",
-          "observedAt": "2026-12-25T14:00:25.084Z",
+          "observedAt": "2026-12-25T23:00:50.941Z",
           "contentHash": "dbdf3a7f5d33751bf4e551aa2bab76c323c49e4a9735194b90bb539712c08c20",
           "freshness": "fresh"
         }
@@ -2453,7 +2453,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/amex/apply/mucard_platinum/index.html",
-            "observedAt": "2026-12-25T14:00:25.482Z",
+            "observedAt": "2026-12-25T23:00:51.336Z",
             "contentHash": "781b28d12247f700c918e759fd0c27e598af4b4dab8545243573d833da5edea4",
             "freshness": "fresh"
           }
@@ -2462,7 +2462,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/amex/apply/mucard_platinum/index.html",
-          "observedAt": "2026-12-25T14:00:25.482Z",
+          "observedAt": "2026-12-25T23:00:51.336Z",
           "contentHash": "781b28d12247f700c918e759fd0c27e598af4b4dab8545243573d833da5edea4",
           "freshness": "fresh"
         }
@@ -2503,7 +2503,7 @@
           },
           "source": {
             "url": "https://www.cr.mufg.jp/apply/card/mufgcard_disney/index.html",
-            "observedAt": "2026-12-25T14:00:25.869Z",
+            "observedAt": "2026-12-25T23:00:51.744Z",
             "contentHash": "133c2de28118603684d01c4de33996b3bea42c07939df6f42c81d18f75ad8759",
             "freshness": "fresh"
           }
@@ -2512,7 +2512,7 @@
       "sources": [
         {
           "url": "https://www.cr.mufg.jp/apply/card/mufgcard_disney/index.html",
-          "observedAt": "2026-12-25T14:00:25.869Z",
+          "observedAt": "2026-12-25T23:00:51.744Z",
           "contentHash": "133c2de28118603684d01c4de33996b3bea42c07939df6f42c81d18f75ad8759",
           "freshness": "fresh"
         }
@@ -2554,7 +2554,7 @@
           },
           "source": {
             "url": "https://www.resonacard.co.jp/cards/visa_toyoko/",
-            "observedAt": "2026-12-25T14:00:23.913Z",
+            "observedAt": "2026-12-25T23:00:49.399Z",
             "contentHash": "12ca62df85b04b39281b5a570c6fe4f1c6e83f708f02a7f5c4b9ff589a5feffe",
             "freshness": "unavailable"
           }
@@ -2563,7 +2563,7 @@
       "sources": [
         {
           "url": "https://www.resonacard.co.jp/cards/visa_toyoko/",
-          "observedAt": "2026-12-25T14:00:23.913Z",
+          "observedAt": "2026-12-25T23:00:49.399Z",
           "contentHash": "12ca62df85b04b39281b5a570c6fe4f1c6e83f708f02a7f5c4b9ff589a5feffe",
           "freshness": "unavailable"
         }
@@ -2605,7 +2605,7 @@
           },
           "source": {
             "url": "https://www.82card.co.jp/jcbcard/card_s/index.html",
-            "observedAt": "2026-12-25T14:00:24.520Z",
+            "observedAt": "2026-12-25T23:00:49.902Z",
             "contentHash": "64cf6e585ea02b937ab0ddb67937235625fd9fa56c2f2259803d3b8bbd114ed0",
             "freshness": "fresh"
           }
@@ -2614,7 +2614,7 @@
       "sources": [
         {
           "url": "https://www.82card.co.jp/jcbcard/card_s/index.html",
-          "observedAt": "2026-12-25T14:00:24.520Z",
+          "observedAt": "2026-12-25T23:00:49.902Z",
           "contentHash": "64cf6e585ea02b937ab0ddb67937235625fd9fa56c2f2259803d3b8bbd114ed0",
           "freshness": "fresh"
         }
